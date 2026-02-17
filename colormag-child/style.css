@@ -1,0 +1,23 @@
+/*
+ Theme Name: Colormag Child
+ Template: colormag
+*/
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@400;700&display=swap');
+:root {
+  --cm-primary: #7c5cff;
+  --cm-accent: #ff7a7a;
+  --cm-bg: #f6f6fb;
+  --cm-text: #1a1a1a;
+}
+html, body { background: var(--cm-bg); color: var(--cm-text); }
+body { font-family: 'Poppins', system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+a { color: var(--cm-primary); text-decoration: none; }
+.site-header { background: linear-gradient(135deg, #ffafbd 0%, #ffd3a4 100%); }
+.site-branding { font-family: 'Playfair Display', serif; font-weight: 700; letter-spacing: .5px; }
+.main-navigation a { color: #fff; padding: 14px 16px; display: inline-block; }
+.site-content { padding: 40px 20px; }
+.card { background: #fff; border-radius: 14px; padding: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.06); }
+.card:hover { transform: translateY(-2px); transition: transform .2s; }
+.entry-title { font-family: 'Playfair Display', serif; font-size: 1.75rem; color: var(--cm-primary); }
+.btn { background: var(--cm-primary); color: #fff; padding: 10px 16px; border-radius: 999px; }
+.widget a { color: var(--cm-primary); }
